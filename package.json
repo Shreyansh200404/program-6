@@ -1,0 +1,9 @@
+{
+  "name": "program-6",
+  "version": "1.0.0",
+  "description": "Docker DevOps Program 6",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
